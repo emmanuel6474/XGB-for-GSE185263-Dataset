@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 from pathlib import Path
 import gzip, re, requests, warnings, time
 import numpy as np, pandas as pd
